@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1759450875 source:c:\users\hugoj\downloads\dfa_json\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
